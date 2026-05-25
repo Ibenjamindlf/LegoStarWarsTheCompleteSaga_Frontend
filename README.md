@@ -49,7 +49,7 @@ Para profesionalizar la plataforma, se integran funcionalidades de alta compleji
 │   ├── hooks/           # Custom hooks reutilizables
 │   ├── locales/         # Traducciones y localización
 │   ├── pages/           # Vistas/páginas de la aplicación
-│   ├── services/        # Lógica de negocio y llamadas a APIs
+│   ├── services/        # Lógica de dominio y llamadas a APIs
 │   ├── App.jsx          # Componente principal
 │   ├── index.css        # Estilos globales
 │   └── main.jsx         # Punto de entrada
