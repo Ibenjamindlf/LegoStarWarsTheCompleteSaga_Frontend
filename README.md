@@ -52,7 +52,7 @@ Para profesionalizar la plataforma, se integran funcionalidades de alta compleji
 │   ├── services/        # Lógica de dominio y llamadas a APIs
 │   ├── App.jsx          # Componente principal
 │   ├── index.css        # Estilos globales
-│   └── main.jsx         # Punto de entrada
+│   └── main.jsx         # Punto de entrada (Componente)
 ├── .gitignore           # Archivos excluidos de Git
 ├── .eslint.config.js    # Reglas de calidad de código
 ├── index.html           # Punto de entrada de la app
